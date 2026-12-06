@@ -71,7 +71,7 @@ leave behind is the edited tracker (and its commit).
       the current point release per stable tree, then for each in-window
       branch check whether the backport has landed (search by upstream
       reference/subject, not `git tag --contains`):
-        git -C ~/src/linux/stable log origin/linux-<series>.y \
+        git -C ~/src/linux/stable log v<series>..origin/linux-<series>.y \
           --grep=bd0e9289e264 --grep='transport count overflow' --format='%h %s'
       The upstream rows are the "Linux kernel" distribution at the top of
       the combined *Patch status* table: refresh their *Current kernel*
