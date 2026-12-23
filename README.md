@@ -26,7 +26,7 @@ Deployment plan and current setup state live in [`WEBSITE.md`](WEBSITE.md).
 
 ## Local development
 
-Requires Hugo ≥ 0.146.0 (the standard edition suffices: no Sass or image
+Requires Hugo ≥ 0.158.0 (the standard edition suffices: no Sass or image
 processing in this site) and Go (for Hugo Modules to fetch the PaperMod
 theme).
 

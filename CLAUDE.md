@@ -365,7 +365,7 @@ leave the file alone and don't commit — don't bump `lastmod`.
 
 ## Build environment
 
-- Hugo **≥ 0.146.0** (PaperMod's minimum); the standard edition
+- Hugo **≥ 0.158.0** (PaperMod's minimum); the standard edition
   suffices — no Sass or image processing in this site. Debian apt is
   too old: `go install github.com/gohugoio/hugo@latest`, kept current
   with `gup update` (see `~/src/cve-tracker-template/NEW-TRACKER.md`
@@ -791,12 +791,6 @@ score yet. Red Hat's own score may be marked `draft`.
   The same line-packing applies to `other.xml`, so a changelog
   attribution there needs an XML parse too (interactively, `python3`
   `xml.etree`; no helper covers it yet).
-
-## Known harmless warnings during build
-
-PaperMod's templates still call `.Language.LanguageDirection` and
-`.Language.LanguageCode`, deprecated in Hugo 0.158.0. The build emits `WARN
-deprecated:` lines for both. Upstream theme issue — don't fix it here.
 
 ## License
 

@@ -8,7 +8,7 @@ config strings differ.
 ## Architecture
 
 - **Source repo:** `github.com/suominen/diagspill` (this repo).
-- **Generator:** Hugo ≥ 0.146.0 (standard edition). Run locally; nothing
+- **Generator:** Hugo ≥ 0.158.0 (standard edition). Run locally; nothing
   built in CI.
 - **Source layout:** Hugo project under `site/`; the tracker is a single
   page at `site/content/_index.md`.
@@ -135,6 +135,6 @@ bug, with the SCTP-specific prose modelled on the sctphantom sibling.
 
 ## Known gaps
 
-- [ ] **Favicons.** PaperMod emits five icon `<link>` tags that 404 unless
+- [ ] **Favicons.** PaperMod emits four icon `<link>` tags that 404 unless
       the icon files exist in `site/static/` — same open item as the
       siblings.
